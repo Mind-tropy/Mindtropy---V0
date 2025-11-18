@@ -1,0 +1,5 @@
+{
+  "name": "Mindtropy",
+  "description": "An AI-powered well-being copilot that analyzes HRV, sleep, and activity data to provide insights and recommendations for improving employee well-being.",
+  "requestFramePermissions": []
+}
